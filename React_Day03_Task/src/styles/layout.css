@@ -1,0 +1,132 @@
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f8f9ff;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+  background-color: #fff;
+  height: 200px;
+  padding: 20px;
+  direction: ltr;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px 20px;
+  border: 2px solid #7c3aed;
+  border-radius: 9999px;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+  background-color: white;
+}
+
+.search-box input:focus {
+  box-shadow: 0 0 0 4px #e9d5ff;
+}
+
+.search-box button {
+  padding: 12px 18px;
+  border: none;
+  background-color: #7c3aed;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background-color: #5b21b6;
+}
+
+.no-data {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  margin-top: 30px;
+}
+
+.loading {
+  display: block;
+  margin: 30px auto;
+  min-height: 200px; 
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  align-items: center;
+  gap: 20px;
+  direction: ltr;
+  margin-top: 20px;
+}
+
+.user-card {
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.profile-icon {
+  background-color: #7c3aed;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 12px;
+}
+
+.profile .content h1 {
+  font-size: 18px;
+  margin: 0;
+  color: #333;
+}
+
+.username {
+  color: #888;
+  font-size: 14px;
+  margin: 4px 0 0;
+}
+
+.info p {
+  font-size: 14px;
+  color: #444;
+  margin: 6px 0;
+  display: flex;
+  align-items: center;
+}
+
+.info i {
+  margin-right: 8px;
+  color: #7c3aed;
+  width: 18px;
+}
